@@ -1,0 +1,11 @@
+{
+    "python.analysis.extraPaths": [
+    "./backend/app"
+],
+"python.testing.pytestArgs": [
+    "backend/tests"
+],
+"python.testing.unittestEnabled": false,
+"python.testing.pytestEnabled": true
+
+}

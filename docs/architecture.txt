@@ -1,0 +1,6 @@
+Architecture overview:
+- Frontend (React SPA) communicates with Backend API (FastAPI) via REST.
+- Backend stores transactional data in a relational DB (Postgres recommended) in production.
+- Time-series data and telemetry should use TimescaleDB or InfluxDB in production.
+- Audit trail is stored append-only and chained by SHA256 hashes for tamper evidence.
+- Auth reference implementation includes password hashing (bcrypt) and TOTP (pyotp) for MFA.
